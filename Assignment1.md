@@ -6,3 +6,8 @@
 
 VIDEO PRESENTATION LINK : 
 https://www.youtube.com/watch?v=QrZ9dqk1o_Y&feature=youtu.be
+
+REFERENCE : 
+https://www.smartdraw.com/entity-relationship-diagram/examples/
+https://www.slideshare.net/mobile/ssuser6c0042/example-for-er-diagram-part11
+https://www.edrawsoft.com/template-faculty-information-chenerd.php
